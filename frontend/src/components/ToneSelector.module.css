@@ -1,0 +1,35 @@
+.wrap {
+  display: inline-flex;
+  padding: 4px;
+  gap: 2px;
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+}
+
+.option {
+  position: relative;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.pill {
+  position: absolute;
+  inset: 0;
+  background: var(--text);
+  border-radius: 999px;
+  z-index: 0;
+}
+
+.label {
+  position: relative;
+  z-index: 1;
+  color: var(--text-dim);
+  transition: color 0.18s ease;
+}
+
+.activeLabel {
+  color: var(--bg);
+}
