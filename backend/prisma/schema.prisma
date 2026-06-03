@@ -1,0 +1,20 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Standup {
+  id          String   @id @default(cuid())
+  yesterday   String   @db.Text
+  today       String   @db.Text
+  blockers    String
+  rawActivity Json
+  tone        String
+  createdAt   DateTime @default(now())
+
+  @@index([createdAt])
+}
